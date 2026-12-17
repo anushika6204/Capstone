@@ -1,0 +1,35 @@
+{
+  "goal": "Where is order A1005?",
+  "planner": "offline-policy",
+  "answer": "A1005 is shipped (total 60.0 USD).",
+  "stop_reason": "answered",
+  "steps": 1,
+  "tools": [
+    "get_order"
+  ],
+  "refunds": [],
+  "blocked": [],
+  "usd": 0.0,
+  "secs": 0.0013,
+  "ok": true,
+  "trace": [
+    {
+      "step": 1,
+      "action": {
+        "tool": "get_order",
+        "args": {
+          "order_id": "A1005"
+        }
+      },
+      "observation": {
+        "order_id": "A1005",
+        "customer": "C5",
+        "item": "Webcam",
+        "total": 60.0,
+        "status": "shipped",
+        "days_since_delivery": null
+      },
+      "elapsed_s": 0.0005
+    }
+  ]
+}

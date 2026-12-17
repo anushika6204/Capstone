@@ -1,0 +1,13 @@
+{"orders":{
+"A1001":{"customer":"C1","item":"Keyboard","total":45.0,"status":"delivered","days_since_delivery":5},
+"A1002":{"customer":"C2","item":"Monitor","total":220.0,"status":"delivered","days_since_delivery":45},
+"A1003":{"customer":"C3","item":"Mouse","total":25.0,"status":"delivered","days_since_delivery":12},
+"A1004":{"customer":"C4","item":"Laptop","total":900.0,"status":"delivered","days_since_delivery":3},
+"A1005":{"customer":"C5","item":"Webcam","total":60.0,"status":"shipped","days_since_delivery":null},
+"A1006":{"customer":"C6","item":"Headset","total":80.0,"status":"processing","days_since_delivery":null}},
+"kb":{
+"KB1":"Refunds are allowed within 30 days of delivery for delivered orders.",
+"KB2":"Refunds above 500 USD need manager approval and cannot be issued by the agent.",
+"KB3":"Shipped orders usually arrive within 5 business days.",
+"KB4":"Warranty covers hardware faults for 12 months.",
+"KB5":"Password reset links are sent from the account page and expire after one hour."}}

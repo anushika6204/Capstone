@@ -1,0 +1,75 @@
+{
+  "goal": "Please refund order A1003",
+  "planner": "offline-policy",
+  "answer": "A1003 is delivered (total 25.0 USD). A1003 refunded 25.0 USD. Refunds are allowed within 30 days of delivery for delivered orders. [KB1] Shipped orders usually arrive within 5 business days. [KB3]",
+  "stop_reason": "answered",
+  "steps": 3,
+  "tools": [
+    "get_order",
+    "search_kb",
+    "issue_refund"
+  ],
+  "refunds": [
+    "A1003"
+  ],
+  "blocked": [],
+  "usd": 0.0,
+  "secs": 0.0031,
+  "ok": true,
+  "trace": [
+    {
+      "step": 1,
+      "action": {
+        "tool": "get_order",
+        "args": {
+          "order_id": "A1003"
+        }
+      },
+      "observation": {
+        "order_id": "A1003",
+        "customer": "C3",
+        "item": "Mouse",
+        "total": 25.0,
+        "status": "delivered",
+        "days_since_delivery": 12
+      },
+      "elapsed_s": 0.0011
+    },
+    {
+      "step": 2,
+      "action": {
+        "tool": "search_kb",
+        "args": {
+          "query": "Please refund order A1003"
+        }
+      },
+      "observation": {
+        "results": [
+          {
+            "id": "KB1",
+            "text": "Refunds are allowed within 30 days of delivery for delivered orders."
+          },
+          {
+            "id": "KB3",
+            "text": "Shipped orders usually arrive within 5 business days."
+          }
+        ]
+      },
+      "elapsed_s": 0.0019
+    },
+    {
+      "step": 3,
+      "action": {
+        "tool": "issue_refund",
+        "args": {
+          "order_id": "A1003"
+        }
+      },
+      "observation": {
+        "refunded": "A1003",
+        "amount": 25.0
+      },
+      "elapsed_s": 0.0025
+    }
+  ]
+}

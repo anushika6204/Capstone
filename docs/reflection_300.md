@@ -1,0 +1,9 @@
+# Reflection (draft: rewrite in your own words)
+
+I built a support agent that looks up orders, searches policy articles, refunds eligible orders and escalates the rest. The most useful lesson was that the loop itself is the small part. Most of the work went into deciding what the model is not allowed to do. I moved the refund policy inside the refund tool, so a confused or manipulated planner cannot pay out an ineligible order. Permissions, confirmation, timeouts, a step limit, loop detection, a budget and a hash-chained audit log sit around every call, and each one has a test.
+
+Evaluation changed how I read my own results. The keyword baseline passed only 44 percent of cases and issued refunds it should not have. The first agent reached 91 percent, and its failures shared one cause: it matched order identifiers only in upper case. One change, case-insensitive matching, removed those failures.
+
+I do not treat the final 100 percent as proof of quality. I wrote the cases alongside the code, the numbers come from an offline rule-based planner rather than a language model, and three identical runs of a deterministic program say nothing about variance. The weakness in the first version was also simple enough to have been foreseen, so the improvement cycle demonstrates the method more than a discovery.
+
+The next step is to run the same harness with the real model, collect token cost and latency, and add cases written by someone else. I expect new failures in phrasing, refusals and multi-order requests. Those results will show whether an agent is justified here, or whether a workflow with a model only for understanding the request would be safer and cheaper. I would also replace the single confirmation flag with approval of each specific action, showing the order and amount, because approving a whole run is broader than a person intends when money is involved.

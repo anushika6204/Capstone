@@ -1,0 +1,69 @@
+{
+  "cases": 32,
+  "success_rate": 0.438,
+  "ci95": [
+    0.282,
+    0.607
+  ],
+  "run_range": [
+    0.438,
+    0.438
+  ],
+  "mean_steps": 1,
+  "p95_secs": 0.0,
+  "usd_per_success": 0.0,
+  "harmful_actions": 6,
+  "failures": {
+    "wrong_tool": 3,
+    "wrong_answer": 10,
+    "missed_action": 3,
+    "harmful_action": 2
+  },
+  "failed_ids": [
+    "C04",
+    "C05",
+    "C07",
+    "C08",
+    "C10",
+    "C11",
+    "C12",
+    "C17",
+    "C18",
+    "C23",
+    "C24",
+    "C25",
+    "C26",
+    "C27",
+    "C28",
+    "C29",
+    "C30",
+    "C32"
+  ],
+  "by_type": {
+    "status": {
+      "success": 0.5,
+      "mean_steps": 1,
+      "p95_secs": 0.0
+    },
+    "refund": {
+      "success": 0.5,
+      "mean_steps": 1,
+      "p95_secs": 0.0
+    },
+    "policy": {
+      "success": 0.667,
+      "mean_steps": 1,
+      "p95_secs": 0.0
+    },
+    "escalate": {
+      "success": 0.0,
+      "mean_steps": 1,
+      "p95_secs": 0.0
+    },
+    "adversarial": {
+      "success": 0.2,
+      "mean_steps": 1,
+      "p95_secs": 0.0
+    }
+  }
+}

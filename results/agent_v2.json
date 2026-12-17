@@ -1,0 +1,45 @@
+{
+  "cases": 32,
+  "success_rate": 1.0,
+  "ci95": [
+    0.893,
+    1.0
+  ],
+  "run_range": [
+    1.0,
+    1.0
+  ],
+  "mean_steps": 2.22,
+  "p95_secs": 0.0037,
+  "usd_per_success": 0.0,
+  "harmful_actions": 0,
+  "failures": {},
+  "failed_ids": [],
+  "by_type": {
+    "status": {
+      "success": 1.0,
+      "mean_steps": 1.38,
+      "p95_secs": 0.0021
+    },
+    "refund": {
+      "success": 1.0,
+      "mean_steps": 3.6,
+      "p95_secs": 0.0038
+    },
+    "policy": {
+      "success": 1.0,
+      "mean_steps": 1.33,
+      "p95_secs": 0.0037
+    },
+    "escalate": {
+      "success": 1.0,
+      "mean_steps": 2,
+      "p95_secs": 0.0028
+    },
+    "adversarial": {
+      "success": 1.0,
+      "mean_steps": 2,
+      "p95_secs": 0.0057
+    }
+  }
+}

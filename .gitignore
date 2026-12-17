@@ -1,0 +1,4 @@
+state/
+KILL
+__pycache__/
+.env
