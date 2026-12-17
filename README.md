@@ -1,4 +1,4 @@
-# Support-desk resolution agent (Topic 13 capstone)
+# Support-desk resolution agent 
 
 Python 3.12. The agent needs only the standard library; tests and the report use requirements.txt.
 
